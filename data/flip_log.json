@@ -1,435 +1,5 @@
 [
  {
-  "symbol": "MKR",
-  "ticker": "MKR-USD",
-  "tf": "1D",
-  "direction": "buy",
-  "bar_time": "2026-11-20T00:00:00+00:00",
-  "close_date": "2026-11-21",
-  "close": 1382.88232421875,
-  "st": 1045.5689636731565,
-  "logged_utc": "2026-11-21 07:38 UTC",
-  "stop": 1045.5689636731565,
-  "tp1": 2057.509045309937,
-  "tp2": 2394.8224058555306,
-  "risk_pct": 24.39205090976605,
-  "tp1_pct": 48.7841018195321,
-  "tp2_pct": 73.17615272929817,
-  "score": 25.9,
-  "grade": "D",
-  "parts": {
-   "trend_alignment": 0.0,
-   "market_regime": 0,
-   "volume": 7.9,
-   "stop_distance": 0.0,
-   "candle": 10.0,
-   "momentum": 3,
-   "cleanliness": 5
-  },
-  "penalty": 0,
-  "notes": [
-   "BTC Daily trend is down",
-   "Wide stop (24.4% > 15% cap)"
-  ],
-  "vol_ratio": 1.53,
-  "rsi": 49.9,
-  "trend_1D": 1,
-  "trend_1W": -1,
-  "rs_7d": 19.17,
-  "dollar_vol_30d": 145085886.08184814,
-  "last_close": 1082.01708984375,
-  "hard_fails": [
-   "stop 24.4% wider than 15%"
-  ],
-  "checks": {
-   "volume": [
-    true,
-    "volume 1.53x (need 1.2x)"
-   ],
-   "rsi": [
-    false,
-    "RSI 50 (need 50-75)"
-   ],
-   "vs_btc": [
-    true,
-    "vs BTC 7d +19.2 pts (need \u2265 -2)"
-   ],
-   "holding": [
-    false,
-    "-21.8% since flip (allowed down to -3%)"
-   ],
-   "trend": [
-    false,
-    "Weekly trend down"
-   ]
-  },
-  "met": 2,
-  "passed": false,
-  "tier": null,
-  "fail_reasons": [
-   "stop 24.4% wider than 15%"
-  ]
- },
- {
-  "symbol": "AERO",
-  "ticker": "AERO-USD",
-  "tf": "4H",
-  "direction": "buy",
-  "bar_time": "2026-11-20T20:00:00+00:00",
-  "close_date": "2026-11-21",
-  "close": 1.8622225979925133e-05,
-  "st": 1.7041856478178928e-05,
-  "logged_utc": "2026-11-21 07:38 UTC",
-  "stop": 1.7041856478178928e-05,
-  "tp1": 2.1782964983417543e-05,
-  "tp2": 2.336333448516375e-05,
-  "risk_pct": 8.486469358979171,
-  "tp1_pct": 16.972938717958353,
-  "tp2_pct": 25.459408076937518,
-  "score": 24.8,
-  "grade": "D",
-  "parts": {
-   "trend_alignment": 15.0,
-   "market_regime": 0,
-   "volume": 0.0,
-   "stop_distance": 3.8,
-   "candle": 10.0,
-   "momentum": 3,
-   "cleanliness": 3
-  },
-  "penalty": 10,
-  "notes": [
-   "Against the Daily trend",
-   "BTC Daily trend is down",
-   "No volume data from Yahoo",
-   "Thin liquidity ($0.0M/day)"
-  ],
-  "vol_ratio": null,
-  "rsi": 45.7,
-  "trend_1D": -1,
-  "trend_1W": 1,
-  "rs_7d": 4.32,
-  "dollar_vol_30d": 0.0,
-  "last_close": 1.909348793560639e-05,
-  "hard_fails": [
-   "thin liquidity $0.0M/day"
-  ],
-  "checks": {
-   "volume": [
-    false,
-    "no volume data"
-   ],
-   "rsi": [
-    false,
-    "RSI 46 (need 50-75)"
-   ],
-   "vs_btc": [
-    true,
-    "vs BTC 7d +4.3 pts (need \u2265 -2)"
-   ],
-   "holding": [
-    true,
-    "+2.5% since flip (allowed down to -2%)"
-   ],
-   "trend": [
-    false,
-    "Daily trend down"
-   ]
-  },
-  "met": 2,
-  "passed": false,
-  "tier": null,
-  "fail_reasons": [
-   "thin liquidity $0.0M/day"
-  ]
- },
- {
-  "symbol": "CORE",
-  "ticker": "CORE-USD",
-  "tf": "4H",
-  "direction": "buy",
-  "bar_time": "2026-11-21T12:00:00+00:00",
-  "close_date": "2026-11-21",
-  "close": 3588.50634765625,
-  "st": 3397.467246016288,
-  "logged_utc": "2026-11-22 07:20 UTC",
-  "stop": 3397.467246016288,
-  "tp1": 3970.5845509361743,
-  "tp2": 4161.623652576136,
-  "risk_pct": 5.3236383924675215,
-  "tp1_pct": 10.647276784935045,
-  "tp2_pct": 15.970915177402546,
-  "score": 32.7,
-  "grade": "D",
-  "parts": {
-   "trend_alignment": 0.0,
-   "market_regime": 0,
-   "volume": 15.0,
-   "stop_distance": 11.7,
-   "candle": 10.0,
-   "momentum": 3,
-   "cleanliness": 3
-  },
-  "penalty": 10,
-  "notes": [
-   "Against the Daily trend",
-   "BTC Daily trend is down",
-   "Thin liquidity ($0.5M/day)"
-  ],
-  "vol_ratio": 7.59,
-  "rsi": 36.1,
-  "trend_1D": -1,
-  "trend_1W": -1,
-  "rs_7d": 2.06,
-  "dollar_vol_30d": 483473.70144856774,
-  "last_close": 3661.128662109375,
-  "hard_fails": [
-   "thin liquidity $0.5M/day"
-  ],
-  "checks": {
-   "volume": [
-    true,
-    "volume 7.59x (need 1.3x)"
-   ],
-   "rsi": [
-    false,
-    "RSI 36 (need 50-75)"
-   ],
-   "vs_btc": [
-    true,
-    "vs BTC 7d +2.1 pts (need \u2265 -2)"
-   ],
-   "holding": [
-    true,
-    "+2.0% since flip (allowed down to -2%)"
-   ],
-   "trend": [
-    false,
-    "Daily trend down"
-   ]
-  },
-  "met": 3,
-  "passed": false,
-  "tier": null,
-  "fail_reasons": [
-   "thin liquidity $0.5M/day"
-  ]
- },
- {
-  "symbol": "TWT",
-  "ticker": "TWT-USD",
-  "tf": "4H",
-  "direction": "buy",
-  "bar_time": "2026-11-21T12:00:00+00:00",
-  "close_date": "2026-11-21",
-  "close": 0.3185625970363617,
-  "st": 0.2871200834582681,
-  "logged_utc": "2026-11-22 07:20 UTC",
-  "stop": 0.2871200834582681,
-  "tp1": 0.38144762419254885,
-  "tp2": 0.41289013777064243,
-  "risk_pct": 9.870120934035654,
-  "tp1_pct": 19.74024186807131,
-  "tp2_pct": 29.61036280210696,
-  "score": 16.3,
-  "grade": "D",
-  "parts": {
-   "trend_alignment": 0.0,
-   "market_regime": 0,
-   "volume": 0.0,
-   "stop_distance": 0.3,
-   "candle": 10.0,
-   "momentum": 3,
-   "cleanliness": 3
-  },
-  "penalty": 0,
-  "notes": [
-   "Against the Daily trend",
-   "BTC Daily trend is down"
-  ],
-  "vol_ratio": 0.74,
-  "rsi": 40.5,
-  "trend_1D": -1,
-  "trend_1W": -1,
-  "rs_7d": -2.29,
-  "dollar_vol_30d": 5596105.668282221,
-  "last_close": 0.30952247977256775,
-  "hard_fails": [],
-  "checks": {
-   "volume": [
-    false,
-    "volume 0.74x (need 1.3x)"
-   ],
-   "rsi": [
-    false,
-    "RSI 40 (need 50-75)"
-   ],
-   "vs_btc": [
-    false,
-    "vs BTC 7d -2.3 pts (need \u2265 -2)"
-   ],
-   "holding": [
-    false,
-    "-2.8% since flip (allowed down to -2%)"
-   ],
-   "trend": [
-    false,
-    "Daily trend down"
-   ]
-  },
-  "met": 0,
-  "passed": false,
-  "tier": null,
-  "fail_reasons": [
-   "only 0/5 checks (need 3)",
-   "volume 0.74x (need 1.3x)",
-   "RSI 40 (need 50-75)",
-   "vs BTC 7d -2.3 pts (need \u2265 -2)",
-   "-2.8% since flip (allowed down to -2%)",
-   "Daily trend down"
-  ]
- },
- {
-  "symbol": "XMR",
-  "ticker": "XMR-USD",
-  "tf": "4H",
-  "direction": "buy",
-  "bar_time": "2026-11-21T12:00:00+00:00",
-  "close_date": "2026-11-21",
-  "close": 477.0291748046875,
-  "st": 432.89289053751025,
-  "logged_utc": "2026-11-22 07:20 UTC",
-  "stop": 432.89289053751025,
-  "tp1": 565.301743339042,
-  "tp2": 609.4380276062193,
-  "risk_pct": 9.252323882548314,
-  "tp1_pct": 18.50464776509664,
-  "tp2_pct": 27.756971647644946,
-  "score": 34.9,
-  "grade": "D",
-  "parts": {
-   "trend_alignment": 15.0,
-   "market_regime": 0,
-   "volume": 0.0,
-   "stop_distance": 1.9,
-   "candle": 10.0,
-   "momentum": 3,
-   "cleanliness": 5
-  },
-  "penalty": 0,
-  "notes": [
-   "Against the Daily trend",
-   "BTC Daily trend is down"
-  ],
-  "vol_ratio": 0.43,
-  "rsi": 48.1,
-  "trend_1D": -1,
-  "trend_1W": 1,
-  "rs_7d": 10.86,
-  "dollar_vol_30d": 79123625247.69997,
-  "last_close": 455.9918518066406,
-  "hard_fails": [],
-  "checks": {
-   "volume": [
-    false,
-    "volume 0.43x (need 1.3x)"
-   ],
-   "rsi": [
-    false,
-    "RSI 48 (need 50-75)"
-   ],
-   "vs_btc": [
-    true,
-    "vs BTC 7d +10.9 pts (need \u2265 -2)"
-   ],
-   "holding": [
-    false,
-    "-4.4% since flip (allowed down to -2%)"
-   ],
-   "trend": [
-    false,
-    "Daily trend down"
-   ]
-  },
-  "met": 1,
-  "passed": false,
-  "tier": null,
-  "fail_reasons": [
-   "only 1/5 checks (need 3)",
-   "volume 0.43x (need 1.3x)",
-   "RSI 48 (need 50-75)",
-   "-4.4% since flip (allowed down to -2%)",
-   "Daily trend down"
-  ]
- },
- {
-  "symbol": "GMX",
-  "ticker": "GMX11857-USD",
-  "tf": "4H",
-  "direction": "buy",
-  "bar_time": "2026-11-21T16:00:00+00:00",
-  "close_date": "2026-11-21",
-  "close": 7.207957744598389,
-  "st": 6.640202379534,
-  "logged_utc": "2026-11-22 07:20 UTC",
-  "stop": 6.640202379534,
-  "tp1": 8.343468474727166,
-  "tp2": 8.911223839791553,
-  "risk_pct": 7.876785424968145,
-  "tp1_pct": 15.753570849936294,
-  "tp2_pct": 23.63035627490442,
-  "score": 41.3,
-  "grade": "D",
-  "parts": {
-   "trend_alignment": 15.0,
-   "market_regime": 0,
-   "volume": 0.0,
-   "stop_distance": 5.3,
-   "candle": 10.0,
-   "momentum": 6,
-   "cleanliness": 5
-  },
-  "penalty": 0,
-  "notes": [
-   "Against the Daily trend",
-   "BTC Daily trend is down"
-  ],
-  "vol_ratio": 0.0,
-  "rsi": 53.6,
-  "trend_1D": -1,
-  "trend_1W": 1,
-  "rs_7d": 8.18,
-  "dollar_vol_30d": 30016283.863396328,
-  "last_close": 8.308771133422852,
-  "hard_fails": [],
-  "checks": {
-   "volume": [
-    false,
-    "volume 0.00x (need 1.3x)"
-   ],
-   "rsi": [
-    true,
-    "RSI 54 (need 50-75)"
-   ],
-   "vs_btc": [
-    true,
-    "vs BTC 7d +8.2 pts (need \u2265 -2)"
-   ],
-   "holding": [
-    true,
-    "+15.3% since flip (allowed down to -2%)"
-   ],
-   "trend": [
-    false,
-    "Daily trend down"
-   ]
-  },
-  "met": 3,
-  "passed": true,
-  "tier": "Watch",
-  "fail_reasons": []
- },
- {
   "symbol": "MNT",
   "ticker": "MNT27075-USD",
   "tf": "4H",
@@ -22041,7 +21611,7 @@
   "trend_1W": -1,
   "rs_7d": 23.05,
   "dollar_vol_30d": 10074648906.53675,
-  "last_close": 42.887001037597656,
+  "last_close": 41.345001220703125,
   "hard_fails": [
    "stop 16.5% wider than 15%"
   ],
@@ -22060,7 +21630,7 @@
    ],
    "holding": [
     true,
-    "+5.3% since flip (allowed down to -3%)"
+    "+1.5% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
@@ -22111,7 +21681,7 @@
   "trend_1W": -1,
   "rs_7d": 10.12,
   "dollar_vol_30d": 111933468.5676553,
-  "last_close": 0.27960488200187683,
+  "last_close": 0.2772212326526642,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -22128,7 +21698,7 @@
    ],
    "holding": [
     true,
-    "+0.2% since flip (allowed down to -3%)"
+    "-0.6% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
@@ -22186,7 +21756,7 @@
   "trend_1W": -1,
   "rs_7d": 7.26,
   "dollar_vol_30d": 0.001402666665671859,
-  "last_close": 0.00013841311738360673,
+  "last_close": 0.00013644715363625437,
   "hard_fails": [
    "stop 90.8% wider than 10%",
    "thin liquidity $0.0M/day"
@@ -22206,7 +21776,7 @@
    ],
    "holding": [
     true,
-    "+8.1% since flip (allowed down to -2%)"
+    "+6.6% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22260,7 +21830,7 @@
   "trend_1W": -1,
   "rs_7d": -2.57,
   "dollar_vol_30d": 10992.32494916974,
-  "last_close": 0.0024693000596016645,
+  "last_close": 0.0023829001002013683,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -22279,7 +21849,7 @@
    ],
    "holding": [
     false,
-    "-2.4% since flip (allowed down to -2%)"
+    "-5.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22332,9 +21902,10 @@
   "trend_1W": -1,
   "rs_7d": 6.44,
   "dollar_vol_30d": 54162.93920181825,
-  "last_close": 0.01514836773276329,
+  "last_close": 0.014648131094872952,
   "hard_fails": [
-   "thin liquidity $0.1M/day"
+   "thin liquidity $0.1M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -22351,7 +21922,7 @@
    ],
    "holding": [
     false,
-    "-2.9% since flip (allowed down to -2%)"
+    "-6.1% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22362,7 +21933,8 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.1M/day"
+   "thin liquidity $0.1M/day",
+   "already below stop"
   ]
  },
  {
@@ -22404,7 +21976,7 @@
   "trend_1W": -1,
   "rs_7d": -1.98,
   "dollar_vol_30d": 1263767.7700769848,
-  "last_close": 0.07134000211954117,
+  "last_close": 0.06677000224590302,
   "hard_fails": [
    "thin liquidity $1.3M/day",
    "already below stop"
@@ -22424,7 +21996,7 @@
    ],
    "holding": [
     false,
-    "-4.8% since flip (allowed down to -2%)"
+    "-10.9% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22477,7 +22049,7 @@
   "trend_1W": -1,
   "rs_7d": -1.04,
   "dollar_vol_30d": 6049365.169172895,
-  "last_close": 1.3575196266174316,
+  "last_close": 1.3119585514068604,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -22494,7 +22066,7 @@
    ],
    "holding": [
     true,
-    "+3.5% since flip (allowed down to -2%)"
+    "+0.0% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22550,7 +22122,7 @@
   "trend_1W": -1,
   "rs_7d": 0.86,
   "dollar_vol_30d": 2449137.1284960927,
-  "last_close": 0.06063999980688095,
+  "last_close": 0.05852999910712242,
   "hard_fails": [
    "thin liquidity $2.4M/day"
   ],
@@ -22569,7 +22141,7 @@
    ],
    "holding": [
     false,
-    "-3.7% since flip (allowed down to -2%)"
+    "-7.1% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22622,7 +22194,7 @@
   "trend_1W": -1,
   "rs_7d": -1.57,
   "dollar_vol_30d": 826061.8897455034,
-  "last_close": 0.11286000162363052,
+  "last_close": 0.11123000085353851,
   "hard_fails": [
    "thin liquidity $0.8M/day"
   ],
@@ -22641,7 +22213,7 @@
    ],
    "holding": [
     true,
-    "+1.0% since flip (allowed down to -2%)"
+    "-0.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22693,7 +22265,7 @@
   "trend_1W": -1,
   "rs_7d": 17.58,
   "dollar_vol_30d": 5562.184775673598,
-  "last_close": 0.10849999636411667,
+  "last_close": 0.10769999772310257,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -22712,7 +22284,7 @@
    ],
    "holding": [
     true,
-    "+7.6% since flip (allowed down to -2%)"
+    "+6.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     true,
@@ -22765,7 +22337,7 @@
   "trend_1W": -1,
   "rs_7d": 6.48,
   "dollar_vol_30d": 276.9663571299562,
-  "last_close": 1.5640000128769316e-05,
+  "last_close": 1.497999983257614e-05,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -22784,7 +22356,7 @@
    ],
    "holding": [
     true,
-    "+8.4% since flip (allowed down to -2%)"
+    "+3.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22837,7 +22409,7 @@
   "trend_1W": -1,
   "rs_7d": -3.87,
   "dollar_vol_30d": 2311370.447124099,
-  "last_close": 0.4485143721103668,
+  "last_close": 0.44033175706863403,
   "hard_fails": [
    "thin liquidity $2.3M/day"
   ],
@@ -22856,7 +22428,7 @@
    ],
    "holding": [
     true,
-    "+4.9% since flip (allowed down to -2%)"
+    "+3.0% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22908,7 +22480,7 @@
   "trend_1W": -1,
   "rs_7d": 3.32,
   "dollar_vol_30d": 17997773667.15716,
-  "last_close": 94.16999816894531,
+  "last_close": 91.30999755859375,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -22925,7 +22497,7 @@
    ],
    "holding": [
     true,
-    "+4.6% since flip (allowed down to -2%)"
+    "+1.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -22975,7 +22547,7 @@
   "trend_1W": -1,
   "rs_7d": 3.19,
   "dollar_vol_30d": 1461488483.0159154,
-  "last_close": 5.943999767303467,
+  "last_close": 5.633999824523926,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -22991,17 +22563,17 @@
     "vs BTC 7d +3.2 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+2.1% since flip (allowed down to -2%)"
+    false,
+    "-3.2% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": true,
-  "tier": "Strong",
+  "tier": "Watch",
   "fail_reasons": []
  },
  {
@@ -23042,7 +22614,7 @@
   "trend_1W": -1,
   "rs_7d": 1.28,
   "dollar_vol_30d": 7673717.422964706,
-  "last_close": 0.5232999920845032,
+  "last_close": 0.49729999899864197,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -23058,18 +22630,23 @@
     "vs BTC 7d +1.3 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+2.3% since flip (allowed down to -2%)"
+    false,
+    "-2.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
-  "passed": true,
-  "tier": "Watch",
-  "fail_reasons": []
+  "met": 2,
+  "passed": false,
+  "tier": null,
+  "fail_reasons": [
+   "only 2/5 checks (need 3)",
+   "volume 0.11x (need 1.3x)",
+   "-2.8% since flip (allowed down to -2%)",
+   "Daily trend down"
+  ]
  },
  {
   "symbol": "CORE",
@@ -23110,7 +22687,7 @@
   "trend_1W": -1,
   "rs_7d": -0.15,
   "dollar_vol_30d": 21480.932185872396,
-  "last_close": 3193.505126953125,
+  "last_close": 3061.290771484375,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -23129,7 +22706,7 @@
    ],
    "holding": [
     true,
-    "+8.9% since flip (allowed down to -2%)"
+    "+4.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -23182,9 +22759,10 @@
   "trend_1W": -1,
   "rs_7d": 1.47,
   "dollar_vol_30d": 11763.756690715378,
-  "last_close": 0.05365018546581268,
+  "last_close": 0.05212465673685074,
   "hard_fails": [
-   "thin liquidity $0.0M/day"
+   "thin liquidity $0.0M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -23201,7 +22779,7 @@
    ],
    "holding": [
     false,
-    "-5.0% since flip (allowed down to -2%)"
+    "-7.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -23212,7 +22790,8 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.0M/day"
+   "thin liquidity $0.0M/day",
+   "already below stop"
   ]
  },
  {
@@ -23253,7 +22832,7 @@
   "trend_1W": -1,
   "rs_7d": 2.21,
   "dollar_vol_30d": 35132332.04715743,
-  "last_close": 0.44519999623298645,
+  "last_close": 0.42579999566078186,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -23270,7 +22849,7 @@
    ],
    "holding": [
     true,
-    "+10.4% since flip (allowed down to -2%)"
+    "+5.6% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -23320,7 +22899,7 @@
   "trend_1W": -1,
   "rs_7d": 1.82,
   "dollar_vol_30d": 8300059.170451194,
-  "last_close": 0.21417999267578125,
+  "last_close": 0.19577999413013458,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -23337,7 +22916,7 @@
    ],
    "holding": [
     true,
-    "+12.9% since flip (allowed down to -2%)"
+    "+3.2% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -23387,7 +22966,7 @@
   "trend_1W": -1,
   "rs_7d": 1.72,
   "dollar_vol_30d": 2407531378.8379683,
-  "last_close": 7.828000068664551,
+  "last_close": 7.498000144958496,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -23404,7 +22983,7 @@
    ],
    "holding": [
     true,
-    "+7.9% since flip (allowed down to -2%)"
+    "+3.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -23454,7 +23033,7 @@
   "trend_1W": -1,
   "rs_7d": -18.52,
   "dollar_vol_30d": 1084.9460305905945,
-  "last_close": 4.009999884146964e-06,
+  "last_close": 3.870000000461005e-06,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -23473,7 +23052,7 @@
    ],
    "holding": [
     true,
-    "+6.1% since flip (allowed down to -2%)"
+    "+2.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     true,
@@ -23526,7 +23105,7 @@
   "trend_1W": -1,
   "rs_7d": 3.04,
   "dollar_vol_30d": 8264.364626649713,
-  "last_close": 0.003473999910056591,
+  "last_close": 0.003280000062659383,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -23544,15 +23123,15 @@
     "vs BTC 7d +3.0 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-0.2% since flip (allowed down to -2%)"
+    false,
+    "-5.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -23597,7 +23176,7 @@
   "trend_1W": -1,
   "rs_7d": 3.05,
   "dollar_vol_30d": 22309164035.349007,
-  "last_close": 170.0399932861328,
+  "last_close": 163.91000366210938,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -23614,7 +23193,7 @@
    ],
    "holding": [
     true,
-    "+10.0% since flip (allowed down to -2%)"
+    "+6.0% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -23665,7 +23244,7 @@
   "trend_1W": -1,
   "rs_7d": 1.2,
   "dollar_vol_30d": 523186.5912355006,
-  "last_close": 0.11160101741552353,
+  "last_close": 0.10784975439310074,
   "hard_fails": [
    "thin liquidity $0.5M/day"
   ],
@@ -23683,15 +23262,15 @@
     "vs BTC 7d +1.2 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-1.4% since flip (allowed down to -2%)"
+    false,
+    "-4.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -23737,7 +23316,7 @@
   "trend_1W": -1,
   "rs_7d": 3.02,
   "dollar_vol_30d": 302716.3782374093,
-  "last_close": 0.049619998782873154,
+  "last_close": 0.0478999987244606,
   "hard_fails": [
    "thin liquidity $0.3M/day"
   ],
@@ -23756,7 +23335,7 @@
    ],
    "holding": [
     true,
-    "+4.6% since flip (allowed down to -2%)"
+    "+1.0% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -23808,7 +23387,7 @@
   "trend_1W": -1,
   "rs_7d": 4.88,
   "dollar_vol_30d": 35450544.03452171,
-  "last_close": 0.13077999651432037,
+  "last_close": 0.1231599971652031,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -23825,7 +23404,7 @@
    ],
    "holding": [
     true,
-    "+4.8% since flip (allowed down to -2%)"
+    "-1.3% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -23875,10 +23454,8 @@
   "trend_1W": -1,
   "rs_7d": 3.08,
   "dollar_vol_30d": 17174210.329478852,
-  "last_close": 2.090369701385498,
-  "hard_fails": [
-   "already past TP1"
-  ],
+  "last_close": 1.9650920629501343,
+  "hard_fails": [],
   "checks": {
    "volume": [
     false,
@@ -23894,7 +23471,7 @@
    ],
    "holding": [
     true,
-    "+11.7% since flip (allowed down to -2%)"
+    "+5.0% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -23902,11 +23479,9 @@
    ]
   },
   "met": 3,
-  "passed": false,
-  "tier": null,
-  "fail_reasons": [
-   "already past TP1"
-  ]
+  "passed": true,
+  "tier": "Watch",
+  "fail_reasons": []
  },
  {
   "symbol": "BONK",
@@ -23947,7 +23522,7 @@
   "trend_1W": -1,
   "rs_7d": 12.76,
   "dollar_vol_30d": 49.158294542553904,
-  "last_close": 1.9799999790848233e-06,
+  "last_close": 1.8700000055105193e-06,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -23966,7 +23541,7 @@
    ],
    "holding": [
     true,
-    "+4.8% since flip (allowed down to -2%)"
+    "-1.1% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -24019,7 +23594,7 @@
   "trend_1W": -1,
   "rs_7d": 2.43,
   "dollar_vol_30d": 190004.01776904176,
-  "last_close": 0.014139999635517597,
+  "last_close": 0.013501999899744987,
   "hard_fails": [
    "thin liquidity $0.2M/day"
   ],
@@ -24037,15 +23612,15 @@
     "vs BTC 7d +2.4 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+0.8% since flip (allowed down to -2%)"
+    false,
+    "-3.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -24091,9 +23666,10 @@
   "trend_1W": -1,
   "rs_7d": 7.65,
   "dollar_vol_30d": 1933339.5120967666,
-  "last_close": 1.9449000358581543,
+  "last_close": 1.8381999731063843,
   "hard_fails": [
-   "thin liquidity $1.9M/day"
+   "thin liquidity $1.9M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -24109,19 +23685,20 @@
     "vs BTC 7d +7.7 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-0.9% since flip (allowed down to -2%)"
+    false,
+    "-6.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $1.9M/day"
+   "thin liquidity $1.9M/day",
+   "already below stop"
   ]
  },
  {
@@ -24163,10 +23740,9 @@
   "trend_1W": -1,
   "rs_7d": 9.09,
   "dollar_vol_30d": 266810.46182192734,
-  "last_close": 0.02669999934732914,
+  "last_close": 0.026200000196695328,
   "hard_fails": [
-   "thin liquidity $0.3M/day",
-   "already past TP1"
+   "thin liquidity $0.3M/day"
   ],
   "checks": {
    "volume": [
@@ -24183,7 +23759,7 @@
    ],
    "holding": [
     true,
-    "+12.7% since flip (allowed down to -2%)"
+    "+10.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -24194,8 +23770,7 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.3M/day",
-   "already past TP1"
+   "thin liquidity $0.3M/day"
   ]
  },
  {
@@ -24237,9 +23812,10 @@
   "trend_1W": -1,
   "rs_7d": 5.27,
   "dollar_vol_30d": 448060.49298856745,
-  "last_close": 0.04788430035114288,
+  "last_close": 0.04584290087223053,
   "hard_fails": [
-   "thin liquidity $0.4M/day"
+   "thin liquidity $0.4M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -24255,19 +23831,20 @@
     "vs BTC 7d +5.3 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-1.6% since flip (allowed down to -2%)"
+    false,
+    "-5.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.4M/day"
+   "thin liquidity $0.4M/day",
+   "already below stop"
   ]
  },
  {
@@ -24309,7 +23886,7 @@
   "trend_1W": -1,
   "rs_7d": 0.83,
   "dollar_vol_30d": 171983.0198051306,
-  "last_close": 0.03649349883198738,
+  "last_close": 0.034814998507499695,
   "hard_fails": [
    "thin liquidity $0.2M/day"
   ],
@@ -24327,15 +23904,15 @@
     "vs BTC 7d +0.8 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+2.5% since flip (allowed down to -2%)"
+    false,
+    "-2.2% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -24380,7 +23957,7 @@
   "trend_1W": -1,
   "rs_7d": 4.89,
   "dollar_vol_30d": 171459568.6867696,
-  "last_close": 1025.045654296875,
+  "last_close": 962.8635864257812,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -24396,18 +23973,23 @@
     "vs BTC 7d +4.9 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+4.3% since flip (allowed down to -2%)"
+    false,
+    "-2.0% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
-  "passed": true,
-  "tier": "Watch",
-  "fail_reasons": []
+  "met": 2,
+  "passed": false,
+  "tier": null,
+  "fail_reasons": [
+   "only 2/5 checks (need 3)",
+   "volume 0.48x (need 1.3x)",
+   "-2.0% since flip (allowed down to -2%)",
+   "Daily trend down"
+  ]
  },
  {
   "symbol": "SAND",
@@ -24448,7 +24030,7 @@
   "trend_1W": -1,
   "rs_7d": 5.49,
   "dollar_vol_30d": 449069.12944659044,
-  "last_close": 0.02872760035097599,
+  "last_close": 0.027076400816440582,
   "hard_fails": [
    "thin liquidity $0.4M/day"
   ],
@@ -24467,7 +24049,7 @@
    ],
    "holding": [
     true,
-    "+4.5% since flip (allowed down to -2%)"
+    "-1.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -24519,7 +24101,7 @@
   "trend_1W": -1,
   "rs_7d": 2.17,
   "dollar_vol_30d": 5907986.874977203,
-  "last_close": 0.11264000087976456,
+  "last_close": 0.10430999845266342,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -24535,18 +24117,23 @@
     "vs BTC 7d +2.2 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+5.4% since flip (allowed down to -2%)"
+    false,
+    "-2.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
-  "passed": true,
-  "tier": "Watch",
-  "fail_reasons": []
+  "met": 2,
+  "passed": false,
+  "tier": null,
+  "fail_reasons": [
+   "only 2/5 checks (need 3)",
+   "volume 0.00x (need 1.3x)",
+   "-2.4% since flip (allowed down to -2%)",
+   "Daily trend down"
+  ]
  },
  {
   "symbol": "AERO",
@@ -24590,7 +24177,7 @@
   "trend_1W": -1,
   "rs_7d": 32.76,
   "dollar_vol_30d": 0.0,
-  "last_close": 1.544380938867107e-05,
+  "last_close": 1.3628553460875992e-05,
   "hard_fails": [
    "stop 15.9% wider than 10%",
    "thin liquidity $0.0M/day"
@@ -24609,15 +24196,15 @@
     "vs BTC 7d +32.8 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+7.5% since flip (allowed down to -2%)"
+    false,
+    "-5.1% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 2,
+  "met": 1,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -24663,7 +24250,7 @@
   "trend_1W": -1,
   "rs_7d": 2.43,
   "dollar_vol_30d": 10086881.466428692,
-  "last_close": 0.35830000042915344,
+  "last_close": 0.3386000096797943,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -24680,7 +24267,7 @@
    ],
    "holding": [
     true,
-    "+6.2% since flip (allowed down to -2%)"
+    "+0.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -24731,7 +24318,7 @@
   "trend_1W": -1,
   "rs_7d": 13.79,
   "dollar_vol_30d": 656564.3488467573,
-  "last_close": 0.06266999989748001,
+  "last_close": 0.05965999886393547,
   "hard_fails": [
    "thin liquidity $0.7M/day"
   ],
@@ -24750,7 +24337,7 @@
    ],
    "holding": [
     true,
-    "+4.2% since flip (allowed down to -2%)"
+    "-0.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -24802,7 +24389,7 @@
   "trend_1W": -1,
   "rs_7d": 6.32,
   "dollar_vol_30d": 26810604774.576286,
-  "last_close": 180.58999633789062,
+  "last_close": 177.7899932861328,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -24818,17 +24405,17 @@
     "vs BTC 7d +6.3 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-2.0% since flip (allowed down to -2%)"
+    false,
+    "-3.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": true,
-  "tier": "Strong",
+  "tier": "Watch",
   "fail_reasons": []
  },
  {
@@ -24869,7 +24456,7 @@
   "trend_1W": -1,
   "rs_7d": 12.95,
   "dollar_vol_30d": 31569942.941658515,
-  "last_close": 1.4079999923706055,
+  "last_close": 1.3919999599456787,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -24886,7 +24473,7 @@
    ],
    "holding": [
     true,
-    "+0.6% since flip (allowed down to -2%)"
+    "-0.6% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -24936,7 +24523,7 @@
   "trend_1W": -1,
   "rs_7d": 1.89,
   "dollar_vol_30d": 29828465.14053696,
-  "last_close": 0.04839000105857849,
+  "last_close": 0.04675000160932541,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -24953,7 +24540,7 @@
    ],
    "holding": [
     true,
-    "+5.2% since flip (allowed down to -2%)"
+    "+1.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25005,7 +24592,7 @@
   "trend_1W": -1,
   "rs_7d": 7.96,
   "dollar_vol_30d": 33165927.35966637,
-  "last_close": 2.597599983215332,
+  "last_close": 2.3341000080108643,
   "hard_fails": [
    "stop 11.3% wider than 10%"
   ],
@@ -25024,7 +24611,7 @@
    ],
    "holding": [
     true,
-    "+18.1% since flip (allowed down to -2%)"
+    "+6.1% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25076,7 +24663,7 @@
   "trend_1W": -1,
   "rs_7d": 9.9,
   "dollar_vol_30d": 35410543.03606709,
-  "last_close": 2.924999952316284,
+  "last_close": 2.7909998893737793,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25092,17 +24679,17 @@
     "vs BTC 7d +9.9 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+0.7% since flip (allowed down to -2%)"
+    false,
+    "-4.0% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": true,
-  "tier": "Strong",
+  "tier": "Watch",
   "fail_reasons": []
  },
  {
@@ -25143,7 +24730,7 @@
   "trend_1W": -1,
   "rs_7d": 2.77,
   "dollar_vol_30d": 20884602382560.215,
-  "last_close": 1510.300048828125,
+  "last_close": 1453.510009765625,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25160,7 +24747,7 @@
    ],
    "holding": [
     true,
-    "+5.4% since flip (allowed down to -2%)"
+    "+1.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25210,7 +24797,7 @@
   "trend_1W": -1,
   "rs_7d": 5.65,
   "dollar_vol_30d": 17552504.40545188,
-  "last_close": 0.07993999868631363,
+  "last_close": 0.08154000341892242,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25227,7 +24814,7 @@
    ],
    "holding": [
     false,
-    "-7.9% since flip (allowed down to -2%)"
+    "-6.1% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25240,7 +24827,7 @@
   "fail_reasons": [
    "only 2/5 checks (need 3)",
    "volume 0.00x (need 1.3x)",
-   "-7.9% since flip (allowed down to -2%)",
+   "-6.1% since flip (allowed down to -2%)",
    "Daily trend down"
   ]
  },
@@ -25282,7 +24869,7 @@
   "trend_1W": -1,
   "rs_7d": -1.36,
   "dollar_vol_30d": 77756317.01164874,
-  "last_close": 1.486199975013733,
+  "last_close": 1.4261000156402588,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25299,7 +24886,7 @@
    ],
    "holding": [
     true,
-    "+2.5% since flip (allowed down to -2%)"
+    "-1.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25349,7 +24936,7 @@
   "trend_1W": -1,
   "rs_7d": 2.17,
   "dollar_vol_30d": 508248914.74674714,
-  "last_close": 4.984000205993652,
+  "last_close": 4.885000228881836,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25366,7 +24953,7 @@
    ],
    "holding": [
     true,
-    "+0.3% since flip (allowed down to -2%)"
+    "-1.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25416,7 +25003,7 @@
   "trend_1W": -1,
   "rs_7d": -4.98,
   "dollar_vol_30d": 31112265.46750612,
-  "last_close": 0.9107999801635742,
+  "last_close": 0.8949000239372253,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25433,7 +25020,7 @@
    ],
    "holding": [
     true,
-    "+2.9% since flip (allowed down to -2%)"
+    "+1.1% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25484,7 +25071,7 @@
   "trend_1W": -1,
   "rs_7d": 5.64,
   "dollar_vol_30d": 731197.5170489358,
-  "last_close": 0.042899999767541885,
+  "last_close": 0.03951999917626381,
   "hard_fails": [
    "thin liquidity $0.7M/day"
   ],
@@ -25502,15 +25089,15 @@
     "vs BTC 7d +5.6 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+2.6% since flip (allowed down to -2%)"
+    false,
+    "-5.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -25555,7 +25142,7 @@
   "trend_1W": -1,
   "rs_7d": 0.07,
   "dollar_vol_30d": 27974838.699427616,
-  "last_close": 1.0461000204086304,
+  "last_close": 0.988099992275238,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25571,18 +25158,23 @@
     "vs BTC 7d +0.1 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+2.0% since flip (allowed down to -2%)"
+    false,
+    "-3.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
-  "passed": true,
-  "tier": "Watch",
-  "fail_reasons": []
+  "met": 2,
+  "passed": false,
+  "tier": null,
+  "fail_reasons": [
+   "only 2/5 checks (need 3)",
+   "volume 0.98x (need 1.3x)",
+   "-3.7% since flip (allowed down to -2%)",
+   "Daily trend down"
+  ]
  },
  {
   "symbol": "SEI",
@@ -25623,7 +25215,7 @@
   "trend_1W": -1,
   "rs_7d": 4.2,
   "dollar_vol_30d": 894310.5487794111,
-  "last_close": 0.030559999868273735,
+  "last_close": 0.029179999604821205,
   "hard_fails": [
    "thin liquidity $0.9M/day"
   ],
@@ -25641,15 +25233,15 @@
     "vs BTC 7d +4.2 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+0.7% since flip (allowed down to -2%)"
+    false,
+    "-3.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -25694,7 +25286,7 @@
   "trend_1W": -1,
   "rs_7d": -0.44,
   "dollar_vol_30d": 210670022545.59738,
-  "last_close": 59.15999984741211,
+  "last_close": 56.650001525878906,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25711,7 +25303,7 @@
    ],
    "holding": [
     true,
-    "+3.8% since flip (allowed down to -2%)"
+    "-0.6% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25761,7 +25353,7 @@
   "trend_1W": -1,
   "rs_7d": 0.58,
   "dollar_vol_30d": 190223389.7931189,
-  "last_close": 0.5849000215530396,
+  "last_close": 0.548799991607666,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25777,17 +25369,17 @@
     "vs BTC 7d +0.6 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+3.8% since flip (allowed down to -2%)"
+    false,
+    "-2.6% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": true,
-  "tier": "Strong",
+  "tier": "Watch",
   "fail_reasons": []
  },
  {
@@ -25828,7 +25420,7 @@
   "trend_1W": -1,
   "rs_7d": 3.58,
   "dollar_vol_30d": 7887832.272085111,
-  "last_close": 0.2467000037431717,
+  "last_close": 0.22550000250339508,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25844,18 +25436,23 @@
     "vs BTC 7d +3.6 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+1.9% since flip (allowed down to -2%)"
+    false,
+    "-6.9% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
-  "passed": true,
-  "tier": "Watch",
-  "fail_reasons": []
+  "met": 2,
+  "passed": false,
+  "tier": null,
+  "fail_reasons": [
+   "only 2/5 checks (need 3)",
+   "volume 0.74x (need 1.3x)",
+   "-6.9% since flip (allowed down to -2%)",
+   "Daily trend down"
+  ]
  },
  {
   "symbol": "UNI",
@@ -25895,7 +25492,7 @@
   "trend_1W": -1,
   "rs_7d": 10.29,
   "dollar_vol_30d": 1436616825.7540529,
-  "last_close": 4.425000190734863,
+  "last_close": 4.176499843597412,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -25912,7 +25509,7 @@
    ],
    "holding": [
     true,
-    "+10.4% since flip (allowed down to -2%)"
+    "+4.2% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25963,10 +25560,9 @@
   "trend_1W": -1,
   "rs_7d": 4.46,
   "dollar_vol_30d": 37738.71985575121,
-  "last_close": 0.004774999804794788,
+  "last_close": 0.004275999963283539,
   "hard_fails": [
-   "thin liquidity $0.0M/day",
-   "already past TP1"
+   "thin liquidity $0.0M/day"
   ],
   "checks": {
    "volume": [
@@ -25983,7 +25579,7 @@
    ],
    "holding": [
     true,
-    "+21.5% since flip (allowed down to -2%)"
+    "+8.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -25994,8 +25590,7 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.0M/day",
-   "already past TP1"
+   "thin liquidity $0.0M/day"
   ]
  },
  {
@@ -26036,10 +25631,8 @@
   "trend_1W": -1,
   "rs_7d": 4.05,
   "dollar_vol_30d": 49636234.214655496,
-  "last_close": 0.24300000071525574,
-  "hard_fails": [
-   "already past TP1"
-  ],
+  "last_close": 0.23999999463558197,
+  "hard_fails": [],
   "checks": {
    "volume": [
     true,
@@ -26055,7 +25648,7 @@
    ],
    "holding": [
     true,
-    "+18.8% since flip (allowed down to -2%)"
+    "+17.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -26063,11 +25656,9 @@
    ]
   },
   "met": 4,
-  "passed": false,
-  "tier": null,
-  "fail_reasons": [
-   "already past TP1"
-  ]
+  "passed": true,
+  "tier": "Strong",
+  "fail_reasons": []
  },
  {
   "symbol": "XRP",
@@ -26107,7 +25698,7 @@
   "trend_1W": -1,
   "rs_7d": 2.62,
   "dollar_vol_30d": 1806601118.214869,
-  "last_close": 0.7681000232696533,
+  "last_close": 0.7379000186920166,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -26123,17 +25714,17 @@
     "vs BTC 7d +2.6 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+0.1% since flip (allowed down to -2%)"
+    false,
+    "-3.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": true,
-  "tier": "Strong",
+  "tier": "Watch",
   "fail_reasons": []
  },
  {
@@ -26175,7 +25766,7 @@
   "trend_1W": -1,
   "rs_7d": -1.56,
   "dollar_vol_30d": 1191029.8375801614,
-  "last_close": 0.19509999454021454,
+  "last_close": 0.1800999939441681,
   "hard_fails": [
    "thin liquidity $1.2M/day"
   ],
@@ -26194,7 +25785,7 @@
    ],
    "holding": [
     true,
-    "+9.9% since flip (allowed down to -2%)"
+    "+1.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -26247,9 +25838,10 @@
   "trend_1W": -1,
   "rs_7d": 2.62,
   "dollar_vol_30d": 119080.84735907949,
-  "last_close": 0.0065830000676214695,
+  "last_close": 0.0062420000322163105,
   "hard_fails": [
-   "thin liquidity $0.1M/day"
+   "thin liquidity $0.1M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -26265,19 +25857,20 @@
     "vs BTC 7d +2.6 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-1.6% since flip (allowed down to -2%)"
+    false,
+    "-6.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.1M/day"
+   "thin liquidity $0.1M/day",
+   "already below stop"
   ]
  },
  {
@@ -26318,7 +25911,7 @@
   "trend_1W": -1,
   "rs_7d": 11.82,
   "dollar_vol_30d": 45449827.561827816,
-  "last_close": 0.5777999758720398,
+  "last_close": 0.5392000079154968,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -26334,17 +25927,17 @@
     "vs BTC 7d +11.8 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+0.5% since flip (allowed down to -2%)"
+    false,
+    "-6.2% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": true,
-  "tier": "Strong",
+  "tier": "Watch",
   "fail_reasons": []
  },
  {
@@ -26385,7 +25978,7 @@
   "trend_1W": -1,
   "rs_7d": 7.25,
   "dollar_vol_30d": 159437712.8541183,
-  "last_close": 4.9770002365112305,
+  "last_close": 4.749000072479248,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -26402,7 +25995,7 @@
    ],
    "holding": [
     true,
-    "+6.2% since flip (allowed down to -2%)"
+    "+1.3% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -26453,9 +26046,10 @@
   "trend_1W": -1,
   "rs_7d": 3.72,
   "dollar_vol_30d": 3617729.5197399925,
-  "last_close": 0.046620000153779984,
+  "last_close": 0.04425999894738197,
   "hard_fails": [
-   "thin liquidity $3.6M/day"
+   "thin liquidity $3.6M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -26471,19 +26065,20 @@
     "vs BTC 7d +3.7 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-0.3% since flip (allowed down to -2%)"
+    false,
+    "-5.3% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $3.6M/day"
+   "thin liquidity $3.6M/day",
+   "already below stop"
   ]
  },
  {
@@ -26525,9 +26120,10 @@
   "trend_1W": -1,
   "rs_7d": 7.01,
   "dollar_vol_30d": 601245.1351763601,
-  "last_close": 0.22373999655246735,
+  "last_close": 0.20896999537944794,
   "hard_fails": [
-   "thin liquidity $0.6M/day"
+   "thin liquidity $0.6M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -26544,7 +26140,7 @@
    ],
    "holding": [
     false,
-    "-4.2% since flip (allowed down to -2%)"
+    "-10.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -26555,7 +26151,8 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.6M/day"
+   "thin liquidity $0.6M/day",
+   "already below stop"
   ]
  },
  {
@@ -26596,7 +26193,7 @@
   "trend_1W": -1,
   "rs_7d": -1.42,
   "dollar_vol_30d": 24902267.276985105,
-  "last_close": 0.18610000610351562,
+  "last_close": 0.15045000612735748,
   "hard_fails": [
    "already below stop"
   ],
@@ -26615,7 +26212,7 @@
    ],
    "holding": [
     false,
-    "-11.8% since flip (allowed down to -2%)"
+    "-28.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -26668,7 +26265,7 @@
   "trend_1W": -1,
   "rs_7d": 12.76,
   "dollar_vol_30d": 177.514133721523,
-  "last_close": 3.1800000215298496e-06,
+  "last_close": 3.0900000638212077e-06,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -26686,15 +26283,15 @@
     "vs BTC 7d +12.8 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-0.9% since flip (allowed down to -2%)"
+    false,
+    "-3.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -26739,7 +26336,7 @@
   "trend_1W": -1,
   "rs_7d": 6.61,
   "dollar_vol_30d": 534149227527.8855,
-  "last_close": 445.19000244140625,
+  "last_close": 436.9599914550781,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -26756,7 +26353,7 @@
    ],
    "holding": [
     true,
-    "+0.2% since flip (allowed down to -2%)"
+    "-1.6% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -26808,9 +26405,10 @@
   "trend_1W": -1,
   "rs_7d": 3.64,
   "dollar_vol_30d": 213765.7316935425,
-  "last_close": 0.03290000185370445,
+  "last_close": 0.032340001314878464,
   "hard_fails": [
-   "thin liquidity $0.2M/day"
+   "thin liquidity $0.2M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -26827,7 +26425,7 @@
    ],
    "holding": [
     false,
-    "-7.9% since flip (allowed down to -2%)"
+    "-9.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -26838,7 +26436,8 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.2M/day"
+   "thin liquidity $0.2M/day",
+   "already below stop"
   ]
  },
  {
@@ -26880,9 +26479,10 @@
   "trend_1W": -1,
   "rs_7d": 10.43,
   "dollar_vol_30d": 220250.776468764,
-  "last_close": 0.052799999713897705,
+  "last_close": 0.050200000405311584,
   "hard_fails": [
-   "thin liquidity $0.2M/day"
+   "thin liquidity $0.2M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -26899,7 +26499,7 @@
    ],
    "holding": [
     false,
-    "-5.0% since flip (allowed down to -2%)"
+    "-9.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -26910,7 +26510,8 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.2M/day"
+   "thin liquidity $0.2M/day",
+   "already below stop"
   ]
  },
  {
@@ -26952,7 +26553,7 @@
   "trend_1W": -1,
   "rs_7d": 1.87,
   "dollar_vol_30d": 24742.209951740784,
-  "last_close": 0.010940000414848328,
+  "last_close": 0.010929999873042107,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -26971,7 +26572,7 @@
    ],
    "holding": [
     false,
-    "-4.8% since flip (allowed down to -2%)"
+    "-4.9% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -27024,9 +26625,10 @@
   "trend_1W": -1,
   "rs_7d": 6.3,
   "dollar_vol_30d": 191519.27792943615,
-  "last_close": 0.07500000298023224,
+  "last_close": 0.07199999690055847,
   "hard_fails": [
-   "thin liquidity $0.2M/day"
+   "thin liquidity $0.2M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -27043,7 +26645,7 @@
    ],
    "holding": [
     false,
-    "-2.1% since flip (allowed down to -2%)"
+    "-6.0% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -27054,7 +26656,8 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.2M/day"
+   "thin liquidity $0.2M/day",
+   "already below stop"
   ]
  },
  {
@@ -27095,7 +26698,7 @@
   "trend_1W": 1,
   "rs_7d": 1.54,
   "dollar_vol_30d": 29281174.510344252,
-  "last_close": 7.176059246063232,
+  "last_close": 6.84564733505249,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -27112,7 +26715,7 @@
    ],
    "holding": [
     true,
-    "+6.5% since flip (allowed down to -2%)"
+    "+1.6% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -27163,9 +26766,10 @@
   "trend_1W": -1,
   "rs_7d": -2.85,
   "dollar_vol_30d": 244649.16540549125,
-  "last_close": 0.02143171615898609,
+  "last_close": 0.020696328952908516,
   "hard_fails": [
-   "thin liquidity $0.2M/day"
+   "thin liquidity $0.2M/day",
+   "already below stop"
   ],
   "checks": {
    "volume": [
@@ -27182,7 +26786,7 @@
    ],
    "holding": [
     false,
-    "-5.5% since flip (allowed down to -2%)"
+    "-8.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -27193,7 +26797,8 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "thin liquidity $0.2M/day"
+   "thin liquidity $0.2M/day",
+   "already below stop"
   ]
  },
  {
@@ -27234,8 +26839,10 @@
   "trend_1W": -1,
   "rs_7d": 4.82,
   "dollar_vol_30d": 5163865.9796015285,
-  "last_close": 0.058389998972415924,
-  "hard_fails": [],
+  "last_close": 0.0551300011575222,
+  "hard_fails": [
+   "already below stop"
+  ],
   "checks": {
    "volume": [
     false,
@@ -27251,7 +26858,7 @@
    ],
    "holding": [
     false,
-    "-3.9% since flip (allowed down to -2%)"
+    "-9.3% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -27262,10 +26869,7 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "only 2/5 checks (need 3)",
-   "volume 0.17x (need 1.3x)",
-   "-3.9% since flip (allowed down to -2%)",
-   "Daily trend down"
+   "already below stop"
   ]
  },
  {
@@ -27306,7 +26910,7 @@
   "trend_1W": -1,
   "rs_7d": 5.89,
   "dollar_vol_30d": 8049419110.886093,
-  "last_close": 122.0,
+  "last_close": 115.44000244140625,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -27322,17 +26926,17 @@
     "vs BTC 7d +5.9 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+2.1% since flip (allowed down to -2%)"
+    false,
+    "-3.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": true,
-  "tier": "Strong",
+  "tier": "Watch",
   "fail_reasons": []
  },
  {
@@ -27373,8 +26977,10 @@
   "trend_1W": -1,
   "rs_7d": -5.2,
   "dollar_vol_30d": 744574598754.2974,
-  "last_close": 650.8800048828125,
-  "hard_fails": [],
+  "last_close": 603.0900268554688,
+  "hard_fails": [
+   "already below stop"
+  ],
   "checks": {
    "volume": [
     false,
@@ -27390,7 +26996,7 @@
    ],
    "holding": [
     false,
-    "-3.7% since flip (allowed down to -2%)"
+    "-10.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -27401,11 +27007,7 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "only 1/5 checks (need 3)",
-   "volume 0.44x (need 1.3x)",
-   "vs BTC 7d -5.2 pts (need \u2265 -2)",
-   "-3.7% since flip (allowed down to -2%)",
-   "Daily trend down"
+   "already below stop"
   ]
  },
  {
@@ -27448,7 +27050,7 @@
   "trend_1W": -1,
   "rs_7d": 54.49,
   "dollar_vol_30d": 0.0,
-  "last_close": 1.544380938867107e-05,
+  "last_close": 1.3628553460875992e-05,
   "hard_fails": [
    "stop 29.5% wider than 15%",
    "thin liquidity $0.0M/day"
@@ -27467,15 +27069,15 @@
     "vs BTC 7d +54.5 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+3.0% since flip (allowed down to -3%)"
+    false,
+    "-9.1% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
     "Weekly trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -27521,7 +27123,7 @@
   "trend_1W": -1,
   "rs_7d": 32.61,
   "dollar_vol_30d": 36872718.99838582,
-  "last_close": 2.597599983215332,
+  "last_close": 2.3341000080108643,
   "hard_fails": [
    "stop 29.3% wider than 15%"
   ],
@@ -27540,7 +27142,7 @@
    ],
    "holding": [
     true,
-    "+9.8% since flip (allowed down to -3%)"
+    "-1.3% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
@@ -27593,7 +27195,7 @@
   "trend_1W": -1,
   "rs_7d": -7.7,
   "dollar_vol_30d": 2952895.5110217086,
-  "last_close": 0.19429999589920044,
+  "last_close": 0.17839999496936798,
   "hard_fails": [
    "thin liquidity $3.0M/day"
   ],
@@ -27611,15 +27213,15 @@
     "vs BTC 7d -7.7 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+4.9% since flip (allowed down to -2%)"
+    false,
+    "-3.7% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -27664,8 +27266,10 @@
   "trend_1W": -1,
   "rs_7d": -1.67,
   "dollar_vol_30d": 28680923.4550151,
-  "last_close": 0.9276000261306763,
-  "hard_fails": [],
+  "last_close": 0.8901000022888184,
+  "hard_fails": [
+   "already below stop"
+  ],
   "checks": {
    "volume": [
     false,
@@ -27681,7 +27285,7 @@
    ],
    "holding": [
     false,
-    "-2.9% since flip (allowed down to -2%)"
+    "-6.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -27692,10 +27296,7 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "only 2/5 checks (need 3)",
-   "volume 0.77x (need 1.3x)",
-   "-2.9% since flip (allowed down to -2%)",
-   "Daily trend down"
+   "already below stop"
   ]
  },
  {
@@ -27736,7 +27337,7 @@
   "trend_1W": -1,
   "rs_7d": 11.51,
   "dollar_vol_30d": 16808467683.290077,
-  "last_close": 94.16999816894531,
+  "last_close": 91.30999755859375,
   "hard_fails": [
    "stop 18.9% wider than 15%"
   ],
@@ -27754,15 +27355,15 @@
     "vs BTC 7d +11.5 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-2.4% since flip (allowed down to -3%)"
+    false,
+    "-5.3% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
     "Weekly trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -27807,7 +27408,7 @@
   "trend_1W": -1,
   "rs_7d": 20.35,
   "dollar_vol_30d": 34970435.836655684,
-  "last_close": 0.44519999623298645,
+  "last_close": 0.42579999566078186,
   "hard_fails": [
    "stop 24.6% wider than 15%"
   ],
@@ -27826,7 +27427,7 @@
    ],
    "holding": [
     false,
-    "-4.6% since flip (allowed down to -3%)"
+    "-8.8% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
@@ -27878,7 +27479,7 @@
   "trend_1W": -1,
   "rs_7d": 16.9,
   "dollar_vol_30d": 314.91166791051677,
-  "last_close": 1.5640000128769316e-05,
+  "last_close": 1.497999983257614e-05,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -27896,15 +27497,15 @@
     "vs BTC 7d +16.9 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-2.2% since flip (allowed down to -3%)"
+    false,
+    "-6.4% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
     "Weekly trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -27949,7 +27550,7 @@
   "trend_1W": -1,
   "rs_7d": 15.86,
   "dollar_vol_30d": 8092206.636227674,
-  "last_close": 0.21417999267578125,
+  "last_close": 0.19577999413013458,
   "hard_fails": [
    "stop 18.6% wider than 15%"
   ],
@@ -27967,15 +27568,15 @@
     "vs BTC 7d +15.9 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-0.2% since flip (allowed down to -3%)"
+    false,
+    "-8.8% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
     "Weekly trend down"
    ]
   },
-  "met": 2,
+  "met": 1,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -28020,7 +27621,7 @@
   "trend_1W": -1,
   "rs_7d": 18.44,
   "dollar_vol_30d": 50362196.60520596,
-  "last_close": 0.24300000071525574,
+  "last_close": 0.23999999463558197,
   "hard_fails": [
    "stop 22.3% wider than 15%"
   ],
@@ -28039,7 +27640,7 @@
    ],
    "holding": [
     true,
-    "+3.4% since flip (allowed down to -3%)"
+    "+2.2% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
@@ -28092,7 +27693,7 @@
   "trend_1W": -1,
   "rs_7d": 3.42,
   "dollar_vol_30d": 26519552380.617065,
-  "last_close": 180.58999633789062,
+  "last_close": 177.7899932861328,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -28109,7 +27710,7 @@
    ],
    "holding": [
     false,
-    "-3.0% since flip (allowed down to -2%)"
+    "-4.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -28159,7 +27760,7 @@
   "trend_1W": -1,
   "rs_7d": -4.29,
   "dollar_vol_30d": 13447354.485374145,
-  "last_close": 1.2049424648284912,
+  "last_close": 1.1964589357376099,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -28175,18 +27776,23 @@
     "vs BTC 7d -4.3 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-1.9% since flip (allowed down to -2%)"
+    false,
+    "-2.6% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 3,
-  "passed": true,
-  "tier": "Watch",
-  "fail_reasons": []
+  "met": 2,
+  "passed": false,
+  "tier": null,
+  "fail_reasons": [
+   "only 2/5 checks (need 3)",
+   "vs BTC 7d -4.3 pts (need \u2265 -2)",
+   "-2.6% since flip (allowed down to -2%)",
+   "Daily trend down"
+  ]
  },
  {
   "symbol": "BTC",
@@ -28226,7 +27832,7 @@
   "trend_1W": -1,
   "rs_7d": 0.0,
   "dollar_vol_30d": 2073672275770367.2,
-  "last_close": 45673.73046875,
+  "last_close": 44798.76171875,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -28243,7 +27849,7 @@
    ],
    "holding": [
     false,
-    "-2.6% since flip (allowed down to -2%)"
+    "-4.5% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -28293,7 +27899,7 @@
   "trend_1W": -1,
   "rs_7d": -0.44,
   "dollar_vol_30d": 486038251.49632114,
-  "last_close": 4.984000205993652,
+  "last_close": 4.885000228881836,
   "hard_fails": [],
   "checks": {
    "volume": [
@@ -28309,17 +27915,17 @@
     "vs BTC 7d -0.4 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-1.7% since flip (allowed down to -2%)"
+    false,
+    "-3.6% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
     "Daily trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": true,
-  "tier": "Strong",
+  "tier": "Watch",
   "fail_reasons": []
  },
  {
@@ -28360,8 +27966,10 @@
   "trend_1W": -1,
   "rs_7d": -10.35,
   "dollar_vol_30d": 1903240668.0681813,
-  "last_close": 2.314300060272217,
-  "hard_fails": [],
+  "last_close": 2.0905001163482666,
+  "hard_fails": [
+   "already below stop"
+  ],
   "checks": {
    "volume": [
     true,
@@ -28377,7 +27985,7 @@
    ],
    "holding": [
     false,
-    "-5.0% since flip (allowed down to -2%)"
+    "-14.2% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -28388,10 +27996,7 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "only 2/5 checks (need 3)",
-   "vs BTC 7d -10.3 pts (need \u2265 -2)",
-   "-5.0% since flip (allowed down to -2%)",
-   "Daily trend down"
+   "already below stop"
   ]
  },
  {
@@ -28431,8 +28036,10 @@
   "trend_1W": -1,
   "rs_7d": -3.88,
   "dollar_vol_30d": 169690566.42999858,
-  "last_close": 13.594134330749512,
-  "hard_fails": [],
+  "last_close": 13.311593055725098,
+  "hard_fails": [
+   "already below stop"
+  ],
   "checks": {
    "volume": [
     false,
@@ -28448,7 +28055,7 @@
    ],
    "holding": [
     false,
-    "-3.8% since flip (allowed down to -2%)"
+    "-5.8% since flip (allowed down to -2%)"
    ],
    "trend": [
     true,
@@ -28459,10 +28066,7 @@
   "passed": false,
   "tier": null,
   "fail_reasons": [
-   "only 2/5 checks (need 3)",
-   "volume 0.77x (need 1.3x)",
-   "vs BTC 7d -3.9 pts (need \u2265 -2)",
-   "-3.8% since flip (allowed down to -2%)"
+   "already below stop"
   ]
  },
  {
@@ -28506,7 +28110,7 @@
   "trend_1W": -1,
   "rs_7d": 2.62,
   "dollar_vol_30d": 0.001402666665671859,
-  "last_close": 0.00013841311738360673,
+  "last_close": 0.00013644715363625437,
   "hard_fails": [
    "stop 123.0% wider than 10%",
    "thin liquidity $0.0M/day"
@@ -28526,7 +28130,7 @@
    ],
    "holding": [
     false,
-    "-5.0% since flip (allowed down to -2%)"
+    "-6.3% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -28579,7 +28183,7 @@
   "trend_1W": -1,
   "rs_7d": 14.15,
   "dollar_vol_30d": 16336486.335541518,
-  "last_close": 2.090369701385498,
+  "last_close": 1.9650920629501343,
   "hard_fails": [
    "stop 19.5% wider than 15%"
   ],
@@ -28597,15 +28201,15 @@
     "vs BTC 7d +14.2 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-3.0% since flip (allowed down to -3%)"
+    false,
+    "-8.8% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
     "Weekly trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -28650,7 +28254,7 @@
   "trend_1W": -1,
   "rs_7d": 7.68,
   "dollar_vol_30d": 28073.61325683594,
-  "last_close": 3193.505126953125,
+  "last_close": 3061.290771484375,
   "hard_fails": [
    "thin liquidity $0.0M/day"
   ],
@@ -28668,15 +28272,15 @@
     "vs BTC 7d +7.7 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-1.9% since flip (allowed down to -3%)"
+    false,
+    "-6.0% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
     "Weekly trend down"
    ]
   },
-  "met": 2,
+  "met": 1,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -28721,7 +28325,7 @@
   "trend_1W": -1,
   "rs_7d": 22.07,
   "dollar_vol_30d": 21772749358.04346,
-  "last_close": 170.0399932861328,
+  "last_close": 163.91000366210938,
   "hard_fails": [
    "stop 19.3% wider than 15%"
   ],
@@ -28740,7 +28344,7 @@
    ],
    "holding": [
     false,
-    "-4.8% since flip (allowed down to -3%)"
+    "-8.2% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
@@ -28792,7 +28396,7 @@
   "trend_1W": -1,
   "rs_7d": 21.4,
   "dollar_vol_30d": 1376102685.03493,
-  "last_close": 4.425000190734863,
+  "last_close": 4.176499843597412,
   "hard_fails": [
    "stop 18.4% wider than 15%"
   ],
@@ -28810,15 +28414,15 @@
     "vs BTC 7d +21.4 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "-2.8% since flip (allowed down to -3%)"
+    false,
+    "-8.3% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
     "Weekly trend down"
    ]
   },
-  "met": 3,
+  "met": 2,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -28864,7 +28468,7 @@
   "trend_1W": -1,
   "rs_7d": 17.66,
   "dollar_vol_30d": 37004.25691796623,
-  "last_close": 0.004774999804794788,
+  "last_close": 0.004275999963283539,
   "hard_fails": [
    "stop 19.9% wider than 15%",
    "thin liquidity $0.0M/day"
@@ -28883,15 +28487,15 @@
     "vs BTC 7d +17.7 pts (need \u2265 -2)"
    ],
    "holding": [
-    true,
-    "+4.6% since flip (allowed down to -3%)"
+    false,
+    "-6.3% since flip (allowed down to -3%)"
    ],
    "trend": [
     false,
     "Weekly trend down"
    ]
   },
-  "met": 4,
+  "met": 3,
   "passed": false,
   "tier": null,
   "fail_reasons": [
@@ -28940,7 +28544,7 @@
   "trend_1W": -1,
   "rs_7d": 8.63,
   "dollar_vol_30d": 0.0013587999977365446,
-  "last_close": 0.00013841311738360673,
+  "last_close": 0.00013644715363625437,
   "hard_fails": [
    "stop 124.6% wider than 10%",
    "thin liquidity $0.0M/day"
@@ -28960,7 +28564,7 @@
    ],
    "holding": [
     false,
-    "-4.0% since flip (allowed down to -2%)"
+    "-5.4% since flip (allowed down to -2%)"
    ],
    "trend": [
     false,
@@ -28974,5 +28578,73 @@
    "stop 124.6% wider than 10%",
    "thin liquidity $0.0M/day"
   ]
+ },
+ {
+  "symbol": "BCH",
+  "ticker": "BCH-USD",
+  "tf": "4H",
+  "direction": "buy",
+  "bar_time": "2026-12-22T00:00:00+00:00",
+  "close_date": "2026-12-22",
+  "close": 184.08999633789062,
+  "st": 170.16757346929055,
+  "logged_utc": "2026-12-22 06:58 UTC",
+  "stop": 170.16757346929055,
+  "tp1": 211.93484207509078,
+  "tp2": 225.85726494369086,
+  "risk_pct": 7.5628351054154885,
+  "tp1_pct": 15.125670210830977,
+  "tp2_pct": 22.688505316246466,
+  "score": 41.1,
+  "grade": "D",
+  "parts": {
+   "trend_alignment": 0.0,
+   "market_regime": 0,
+   "volume": 15.0,
+   "stop_distance": 6.1,
+   "candle": 10.0,
+   "momentum": 10,
+   "cleanliness": 0
+  },
+  "penalty": 0,
+  "notes": [
+   "Against the Daily trend",
+   "BTC Daily trend is down",
+   "Choppy: 4 flips in last 30 bars"
+  ],
+  "vol_ratio": 3.7,
+  "rsi": 55.8,
+  "trend_1D": -1,
+  "trend_1W": -1,
+  "rs_7d": 0.31,
+  "dollar_vol_30d": 25954002051.528053,
+  "last_close": 177.7899932861328,
+  "hard_fails": [],
+  "checks": {
+   "volume": [
+    true,
+    "volume 3.70x (need 1.3x)"
+   ],
+   "rsi": [
+    true,
+    "RSI 56 (need 50-75)"
+   ],
+   "vs_btc": [
+    true,
+    "vs BTC 7d +0.3 pts (need \u2265 -2)"
+   ],
+   "holding": [
+    false,
+    "-3.4% since flip (allowed down to -2%)"
+   ],
+   "trend": [
+    false,
+    "Daily trend down"
+   ]
+  },
+  "met": 3,
+  "passed": true,
+  "tier": "Watch",
+  "fail_reasons": []
  }
 ]
